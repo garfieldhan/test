@@ -1,0 +1,409 @@
+[22:36:10] [main/INFO]: JVM Uptime at startup: 39ms
+[22:36:11] [main/INFO]: Starting FancyModLoader version 12.0.12 (CLIENT in PROD)
+[22:36:11] [main/INFO]: Game directory: /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge
+[22:36:11] [main/INFO]: Found 2 early service jars (out of 113) in 23ms
+[22:36:11] [main/INFO]: Loading FML Early Services:
+[22:36:11] [main/INFO]:  - /Users/garfield/Library/Application Support/minecraft/libraries/net/neoforged/fancymodloader/loader/12.0.12/loader-12.0.12.jar
+[22:36:11] [main/INFO]:  - /Users/garfield/Library/Application Support/minecraft/libraries/net/neoforged/fancymodloader/earlydisplay/12.0.12/earlydisplay-12.0.12.jar
+[22:36:11] [main/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[22:36:11] [main/INFO]: GL info: Apple M5 GL version 4.1 Metal - 91.7, Apple
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Marking unmodified client jar as claimed to prevent loading: /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/26.3-NeoForge.jar
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Failed to find common Minecraft classes and resources on the classpath. Assuming we're launching production.
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "minecraft-client-patched-26.3.0.102.jar" [locator: game locator, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "neoforge-26.3.0.102-universal.jar" [locator: game locator, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "controllable-neoforge-26.3-0.26.2.jar" [locator: {mods folder locator at /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/mods}, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "ferritecore-9.0.0-neoforge.jar" [locator: {mods folder locator at /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/mods}, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "framework-neoforge-26.3-0.13.27.jar" [locator: {mods folder locator at /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/mods}, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "local-multiplayer-neoforge-26.3-1.2.0-R10.jar" [locator: {mods folder locator at /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/mods}, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "local-multiplayer-neoforge-26.3-1.2.0-R8.jar" [locator: {mods folder locator at /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/mods}, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found mod file "remnants_ballistics-neoforge-26.3-0.6.0-ammo4x-guardian-miner.jar" [locator: {mods folder locator at /Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/mods}, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found 2 mod files for modid local_multiplayer, selecting local-multiplayer-neoforge-26.3-1.2.0-R10.jar as it is the most recent based on version data:
+	1.2.0-R10 from local-multiplayer-neoforge-26.3-1.2.0-R10.jar
+	1.2.0-R8 from local-multiplayer-neoforge-26.3-1.2.0-R8.jar
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found 2 dependencies adding them to mods collection
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-26.3.0.102-universal.jar, locator: jarinjar, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: Found library file "net.neoforged.neoforge-coremods-26.3.0.102.jar" [parent: neoforge-26.3.0.102-universal.jar, locator: jarinjar, reader: mod manifest]
+[22:36:11] [ForkJoinPool.commonPool-worker-6/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Controllable 0.26.2 (controllable)
+		Ferrite Core 9.0.0 (ferritecore)
+		Framework 0.13.27 (framework)
+		local-multiplayer 1.2.0-R10 (local_multiplayer)
+		Minecraft 26.3 (minecraft)
+		NeoForge 26.3.0.102 (neoforge)
+		Remnants: Ballistics 0.6.0 (remnants_ballistics)
+[22:36:11] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/Users/garfield/Library/Application%20Support/minecraft/libraries/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar Service=FML Env=CLIENT
+[22:36:11] [main/INFO]: Loading FML Plugins:
+[22:36:11] [main/INFO]:  - ~libraries/net/neoforged/neoforge/26.3.0.102/neoforge-26.3.0.102-universal.jar > net.neoforged.neoforge-coremods-26.3.0.102.jar
+[22:36:11] [main/INFO]: Building game content classloader:
+ - controllable (jar(mods/controllable-neoforge-26.3-0.26.2.jar))
+ - ferritecore (jar(mods/ferritecore-9.0.0-neoforge.jar))
+ - framework (jar(mods/framework-neoforge-26.3-0.13.27.jar))
+ - local_multiplayer (jar(mods/local-multiplayer-neoforge-26.3-1.2.0-R10.jar))
+ - minecraft (jar(~libraries/net/neoforged/minecraft-client-patched/26.3.0.102/minecraft-client-patched-26.3.0.102.jar))
+ - mixinextras.neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.102/neoforge-26.3.0.102-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (jar(~libraries/net/neoforged/neoforge/26.3.0.102/neoforge-26.3.0.102-universal.jar))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - remnants_ballistics (jar(mods/remnants_ballistics-neoforge-26.3-0.6.0-ammo4x-guardian-miner.jar))
+[22:36:11] [main/INFO]: Built game content classloader in 8ms
+[22:36:11] [main/INFO]: [CGB-START] config=/Users/garfield/Library/Application Support/minecraft/versions/26.3-NeoForge/config/controllergunbridge.properties enabled=true primary=true guests=true diagnostics=false java=25.0.5 os=Mac OS X
+[22:36:11] [main/INFO]: Local Multiplayer 1.2.0-R10 integrated gun compatibility loaded; targets: remnants=true jegn=false local=true
+[22:36:11] [main/WARN]: Reference map 'framework.refmap.json' for framework.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[22:36:11] [main/WARN]: Reference map 'controllable.refmap.json' for controllable.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[22:36:11] [main/WARN]: Reference map 'controllable.refmap.json' for controllable.neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[22:36:11] [main/WARN]: Error loading class: mezz/jei/gui/overlay/ingredients/IngredientGrid (java.lang.ClassNotFoundException: mezz.jei.gui.overlay.ingredients.IngredientGrid)
+[22:36:11] [main/WARN]: Error loading class: mezz/jei/gui/overlay/ingredients/IngredientGridWithNavigation (java.lang.ClassNotFoundException: mezz.jei.gui.overlay.ingredients.IngredientGridWithNavigation)
+[22:36:11] [main/WARN]: Error loading class: mezz/jei/gui/overlay/IngredientListOverlay (java.lang.ClassNotFoundException: mezz.jei.gui.overlay.IngredientListOverlay)
+[22:36:11] [main/WARN]: Error loading class: mezz/jei/common/input/MouseUtil (java.lang.ClassNotFoundException: mezz.jei.common.input.MouseUtil)
+[22:36:11] [main/WARN]: Error loading class: mezz/jei/gui/PageNavigation (java.lang.ClassNotFoundException: mezz.jei.gui.PageNavigation)
+[22:36:11] [main/WARN]: Error loading class: me/shedaniel/math/impl/PointHelper (java.lang.ClassNotFoundException: me.shedaniel.math.impl.PointHelper)
+[22:36:12] [Datafixer Bootstrap #0/INFO]: 310 Datafixer optimizations took 124 milliseconds
+[22:36:12] [main/WARN]: Unable to parse version 27.2 to a codename.
+[22:36:12] [pool-12-thread-1/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[22:36:14] [modloading-worker-0/INFO]: NeoForge mod loading, version 26.3.0.102, for MC 26.3
+[22:36:14] [Render thread/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[22:36:14] [Render thread/INFO]: Setting user: Garfield
+[22:36:14] [Render thread/INFO]: Backend library: LWJGL version 3.4.3+4
+[22:36:14] [Render thread/INFO]: Using graphics backend OpenGL, using drivers: 4.1 Metal - 91.7
+[22:36:14] [Render thread/INFO]: Using graphics device: Apple M5 (Apple)
+[22:36:14] [Render thread/INFO]: Using graphics device extensions: GL_ARB_draw_indirect, GL_EXT_texture_filter_anisotropic
+[22:36:14] [Render thread/INFO]: Created window using SDL video driver: cocoa
+[22:36:14] [Render thread/INFO]: Info log when linking program containing VERTEX neoforge:fml_els/gui.vert, FRAGMENT neoforge:fml_els/gui_color.frag. Log output: WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:16] [Download-2/ERROR]: Failed to fetch user properties
+com.mojang.authlib.exceptions.InvalidCredentialsException: Status: 401
+	at com.mojang.authlib.exceptions.MinecraftClientHttpException.toAuthenticationException(MinecraftClientHttpException.java:70)
+	at com.mojang.authlib.services.MinecraftServicesUserApiService.fetchProperties(MinecraftServicesUserApiService.java:168)
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.lambda$new$1(Minecraft.java:419)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=ErrorResponse[path=/player/attributes, error=null, errorMessage=null, details=null]]
+	at com.mojang.authlib.minecraft.client.MinecraftClient.buildHttpException(MinecraftClient.java:170)
+	at com.mojang.authlib.minecraft.client.MinecraftClient.readServiceResponse(MinecraftClient.java:147)
+	at com.mojang.authlib.minecraft.client.MinecraftClient.getWithEtag(MinecraftClient.java:81)
+	at com.mojang.authlib.minecraft.client.MinecraftClient.get(MinecraftClient.java:65)
+	at com.mojang.authlib.services.MinecraftServicesUserApiService.fetchProperties(MinecraftServicesUserApiService.java:118)
+	... 5 more
+[22:36:17] [modloading-worker-0/INFO]: local-multiplayer loaded for Minecraft 26.3.
+[22:36:17] [modloading-worker-0/INFO]: Remnants: Ballistics loaded 16 weapons and 23 attachments on NeoForge
+[22:36:17] [modloading-worker-0/INFO]: No mods enabled for version check
+[22:36:17] [modloading-worker-0/INFO]: local-multiplayer client loaded for Minecraft 26.3.
+[22:36:17] [modloading-sync-worker/INFO]: local-multiplayer client configuration loaded: 5 profiles, layout TRIPLE
+[22:36:17] [modloading-sync-worker/INFO]: Applying gamepad mappings from internal database
+[22:36:17] [modloading-sync-worker/INFO]: Successfully updated 179 gamepad mappings
+[22:36:17] [Render thread/INFO]: Reloading ResourceManager: vanilla, vanilla, mod_resources, mod/remnants_ballistics, mod/local_multiplayer, mod/framework, mod/controllable, mod/ferritecore, mod/neoforge
+[22:36:17] [Worker-Main-7/INFO]: Found unifont_all_no_pua-17.0.01.hex, loading
+[22:36:17] [Worker-Main-9/INFO]: Found unifont_pua-17.0.01.hex, loading
+[22:36:17] [Worker-Main-8/INFO]: Found unifont_jp_patch-17.0.01.hex, loading
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/terrain, FRAGMENT minecraft:core/terrain. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_04' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/rendertype_crumbling, FRAGMENT minecraft:core/rendertype_crumbling. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/terrain, FRAGMENT minecraft:core/terrain. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_04' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/block, FRAGMENT minecraft:core/block. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/screenquad, FRAGMENT minecraft:core/oit_composite. Log output: WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/screenquad, FRAGMENT minecraft:core/integrate_depth. Log output: WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/animate_sprite, FRAGMENT minecraft:core/animate_sprite_blit. Log output: WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/particle, FRAGMENT minecraft:core/particle. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/particle, FRAGMENT minecraft:core/particle. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/particle, FRAGMENT minecraft:core/particle. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/rendertype_lines, FRAGMENT minecraft:core/rendertype_lines. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/rendertype_entity_shadow, FRAGMENT minecraft:core/rendertype_entity_shadow. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/particle, FRAGMENT minecraft:core/particle. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/terrain, FRAGMENT minecraft:core/terrain. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_04' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/clouds, FRAGMENT minecraft:core/clouds. Log output: WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/screenquad, FRAGMENT minecraft:core/oit_depth_bounds_cull. Log output: WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/block, FRAGMENT minecraft:core/block. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/terrain, FRAGMENT minecraft:core/terrain. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_04' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/clouds, FRAGMENT minecraft:core/clouds. Log output: WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/rendertype_entity_shadow, FRAGMENT minecraft:core/rendertype_entity_shadow. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/text, FRAGMENT minecraft:core/text. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/rendertype_lines, FRAGMENT minecraft:core/rendertype_lines. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/rendertype_crumbling, FRAGMENT minecraft:core/rendertype_crumbling. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:17] [Render thread/INFO]: Info log when linking program containing VERTEX minecraft:core/entity, FRAGMENT minecraft:core/entity. Log output: WARNING: Output of vertex shader '_interface_variable_01' not read by fragment shader
+WARNING: Output of vertex shader '_interface_variable_00' not read by fragment shader
+
+[22:36:18] [Render thread/INFO]: OpenAL initialized on device MacBook Air扬声器
+[22:36:18] [Render thread/INFO]: Sound engine started
+[22:36:18] [Render thread/INFO]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 2048x2048x0 minecraft:textures/atlas/items.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 2048x1024x0 minecraft:textures/atlas/gui.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[22:36:18] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[22:36:18] [Render thread/INFO]: Loaded 0 entity animations
+[22:36:18] [Render thread/INFO]: Loaded 16 gun animation sets
+[22:36:18] [Render thread/INFO]: Controllable optional API detected: Status[present=true, version=0.26.2, apiCompatible=true, backend=SDL3ControllerManager, devicesSeen=0, error=]
+[22:36:18] [Download-2/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 144b66da95f84393a6b0eca3f4a4024d
+[22:36:18] [Download-2/ERROR]: Failed to fetch Realms feature flags
+com.mojang.realmsclient.exception.RealmsServiceException: Realms authentication error with message 'java.lang.RuntimeException: Failed to parse into SignedJWT: 144b66da95f84393a6b0eca3f4a4024d'
+	at TRANSFORMER/minecraft@26.3/com.mojang.realmsclient.client.RealmsClient.execute(RealmsClient.java:622)
+	at TRANSFORMER/minecraft@26.3/com.mojang.realmsclient.client.RealmsClient.fetchFeatureFlags(RealmsClient.java:177)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[22:36:19] [Download-1/INFO]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 144b66da95f84393a6b0eca3f4a4024d
+[22:36:19] [Download-1/ERROR]: Couldn't connect to realms
+com.mojang.realmsclient.exception.RealmsServiceException: Realms authentication error with message 'java.lang.RuntimeException: Failed to parse into SignedJWT: 144b66da95f84393a6b0eca3f4a4024d'
+	at TRANSFORMER/minecraft@26.3/com.mojang.realmsclient.client.RealmsClient.execute(RealmsClient.java:622)
+	at TRANSFORMER/minecraft@26.3/com.mojang.realmsclient.client.RealmsClient.clientCompatible(RealmsClient.java:337)
+	at TRANSFORMER/minecraft@26.3/com.mojang.realmsclient.RealmsAvailability.lambda$check$0(RealmsAvailability.java:50)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[22:36:22] [Render thread/WARN]: The following mods have version differences that were not resolved:
+local_multiplayer (version 1.2.0-R9 -> 1.2.0-R10)
+Things may not work well.
+[22:36:22] [Worker-Main-4/INFO]: Loaded 1883 advancements
+[22:36:22] [Render thread/INFO]: Loaded 0 recipe priority overrides
+[22:36:22] [Server thread/INFO]: Starting integrated minecraft server version 26.3
+[22:36:22] [Server thread/INFO]: Generating keypair
+[22:36:22] [Server thread/INFO]: Loading server configs...
+[22:36:22] [Server thread/INFO]: Loading 0 persistent chunks...
+[22:36:22] [Server thread/INFO]: 准备生成区域中：16%
+[22:36:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:overworld
+[22:36:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_nether
+[22:36:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_end
+[22:36:22] [Server thread/INFO]: Successfully initialized permission handler neoforge:default_handler
+[22:36:23] [Server thread/INFO]: Loading 49 chunks for player spawn...
+[22:36:23] [Server thread/INFO]: 准备生成区域中：100%
+[22:36:23] [Server thread/INFO]: Time elapsed: 508 ms
+[22:36:23] [Server thread/INFO]: Garfield[local:E:b51062c7] logged in with entity id 64 at (68.79702336208196, 64.0, 6.91352093933446)
+[22:36:23] [Server thread/INFO]: System chat: Garfield加入了游戏
+[22:36:23] [Server thread/INFO]: Changing view distance to 8, from 10
+[22:36:23] [Server thread/INFO]: Changing simulation distance to 6, from 0
+[22:36:23] [Render thread/WARN]: Requested post effect does not exist: minecraft:end_of_frame
+[22:36:23] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[22:36:23] [Render thread/INFO]: Loaded 9 advancements
+[22:36:23] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[22:36:23] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 8.
+[22:36:23] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 8 reached during a single frame. New capacity will be 32.
+[22:36:23] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[22:36:23] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[22:36:24] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[22:36:24] [Server thread/INFO]: 酷洛米[local:E:f2490a90] logged in with entity id 275 at (73.02819713914707, 64.0, 7.621612362626468)
+[22:36:24] [Server thread/INFO]: System chat: 酷洛米加入了游戏
+[22:36:24] [Render thread/INFO]: [System] [CHAT] 酷洛米加入了游戏
+[22:36:24] [Render thread/INFO]: Independent input ready: keyboard/mouse host=f43b84b7-e46c-3774-8c18-a0c4e58c83d9 controller guest=2e652222-a7d0-416f-969b-82a9a11229cf entity=275
+[22:36:24] [Render thread/INFO]: Split views activated for real player entities [275] layout LEFT_RIGHT
+[22:36:24] [Render thread/INFO]: Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[22:36:24] [Render thread/INFO]: Resizing Terrain UBO, capacity limit of 1 reached during a single frame. New capacity will be 2.
+[22:36:24] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 256 reached during a single frame. New capacity will be 512.
+[22:36:24] [Server thread/INFO]: Saving and pausing game...
+[22:36:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:overworld
+[22:36:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_nether
+[22:36:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_end
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#1][2026-12-11T14:36:25.779575Z][Render thread] game.cached Window.getWidth/Height=1708x960 Window.getScreenWidth/Height=854x480 gui=427x240 scale=4 scope=null gui.screen=net.minecraft.client.gui.screens.PauseScreen mainTarget=1708x960 compositeTarget=1708x960
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#2][2026-12-11T14:36:25.781897Z][Render thread] toggle.request activePlayers=2 enabled=false recovery=false
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#3][2026-12-11T14:36:25.782113Z][Render thread] start.begin players=2 fullscreen=false
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#4][2026-12-11T14:36:25.791592Z][Render thread] start.initial.displays=[Monitor[id=1, bounds=Bounds[x=0, y=0, width=1470, height=956], primary=true, contentScale=1.0, pixelWidth=2940, pixelHeight=1912], Monitor[id=2, bounds=Bounds[x=-130, y=-1050, width=1680, height=1050], primary=false, contentScale=1.0, pixelWidth=1680, pixelHeight=1050]]
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#5][2026-12-11T14:36:25.793736Z][Render thread] start.before.native=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=true, maximized=false, minimized=false]
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#6][2026-12-11T14:36:25.794017Z][Render thread] start.windowed.native=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=true, maximized=false, minimized=false]
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#7][2026-12-11T14:36:25.794092Z][Render thread] start.normal.native=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=true, maximized=false, minimized=false]
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#8][2026-12-11T14:36:25.794417Z][Render thread] start.canvas desktop=Bounds[x=-130, y=-1050, width=1680, height=2006] selected=[Monitor[id=1, bounds=Bounds[x=0, y=0, width=1470, height=956], primary=true, contentScale=1.0, pixelWidth=2940, pixelHeight=1912], Monitor[id=2, bounds=Bounds[x=-130, y=-1050, width=1680, height=1050], primary=false, contentScale=1.0, pixelWidth=1680, pixelHeight=1050]]
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#9][2026-12-11T14:36:25.794527Z][Render thread] start.framebuffer.before=1708x960
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#10][2026-12-11T14:36:25.799780Z][Render thread] start.apply.request bordered=false bounds=Bounds[x=-130, y=-1050, width=1680, height=2006] scale=2.0
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#11][2026-12-11T14:36:25.804106Z][Render thread] start.apply_canvas.sync.native.begin
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#12][2026-12-11T14:36:25.805033Z][Render thread] start.apply_canvas.sync.game.begin
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#13][2026-12-11T14:36:25.805397Z][Render thread] start.apply_canvas.sync.done
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#14][2026-12-11T14:36:25.805480Z][Render thread] start.actual.native=WindowState[bounds=Bounds[x=-130, y=-1050, width=1680, height=2006], bordered=false, maximized=false, minimized=false]
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#15][2026-12-11T14:36:25.805539Z][Render thread] start.framebuffer.actual=3360x4012
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#16][2026-12-11T14:36:25.805662Z][Render thread] start.viewports=[Viewport[x=260, y=2100, width=2940, height=1912], Viewport[x=0, y=0, width=3360, height=2100]]
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#17][2026-12-11T14:36:25.805695Z][Render thread] start.ok mapping=active
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#18][2026-12-11T14:36:25.807995Z][Render thread] game.cached Window.getWidth/Height=1708x960 Window.getScreenWidth/Height=854x480 gui=427x240 scale=4 scope=null gui.screen=<none> mainTarget=1708x960 compositeTarget=1708x960
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#19][2026-12-11T14:36:25.808405Z][Render thread] tick.menu screenOpen=false globalMenu=false suspended=false transitioning=false
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#20][2026-12-11T14:36:25.868258Z][Render thread] game.cached Window.getWidth/Height=3360x4012 Window.getScreenWidth/Height=1680x2006 gui=336x402 scale=10 scope=null gui.screen=<none> mainTarget=1494x458 compositeTarget=1708x960
+[22:36:25] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#21][2026-12-11T14:36:25.918677Z][Render thread] game.cached Window.getWidth/Height=3360x4012 Window.getScreenWidth/Height=1680x2006 gui=336x402 scale=10 scope=null gui.screen=<none> mainTarget=2940x1912 compositeTarget=3360x4012
+[22:36:30] [Render thread/INFO]: Controllable optional API detected: Status[present=true, version=0.26.2, apiCompatible=true, backend=SDL3ControllerManager, devicesSeen=2, error=]
+[22:36:30] [Render thread/INFO]: Local gamepad assigned exclusively: Xbox Series X Controller JID=7 player=f43b84b7-e46c-3774-8c18-a0c4e58c83d9 primary=true
+[22:36:31] [Render thread/INFO]: Local gamepad assigned exclusively: Xbox Series X Controller JID=8 player=2e652222-a7d0-416f-969b-82a9a11229cf primary=false
+[22:36:33] [Render thread/INFO]: Controllable optional API detected: Status[present=true, version=0.26.2, apiCompatible=true, backend=SDL3ControllerManager, devicesSeen=3, error=]
+[22:36:53] [Render thread/INFO]: Controllable optional API detected: Status[present=true, version=0.26.2, apiCompatible=true, backend=SDL3ControllerManager, devicesSeen=4, error=]
+[22:37:10] [Render thread/INFO]: Resizing Chunk Sections UBO, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#22][2026-12-11T14:37:13.255112Z][Render thread] screen.opening=net.minecraft.client.gui.screens.PauseScreen suspended=false transitioning=false
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#23][2026-12-11T14:37:13.255820Z][Render thread] menu.pause.request suspended=false transitioning=false
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#24][2026-12-11T14:37:13.256340Z][Render thread] restore.begin saved=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=true, maximized=false, minimized=false] fullscreen=false
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#25][2026-12-11T14:37:13.256553Z][Render thread] restore.unmaximize.request
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#26][2026-12-11T14:37:13.256935Z][Render thread] restore.unmaximize.sync.native.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#27][2026-12-11T14:37:13.257072Z][Render thread] restore.unmaximize.sync.game.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#28][2026-12-11T14:37:13.257181Z][Render thread] restore.unmaximize.sync.done
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#29][2026-12-11T14:37:13.257707Z][Render thread] restore.apply.request saved=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=true, maximized=false, minimized=false] fullscreen=false targetBounds=Bounds[x=308, y=238, width=854, height=480]
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#30][2026-12-11T14:37:13.257833Z][Render thread] restore.before_border.native=WindowState[bounds=Bounds[x=-130, y=-1050, width=1680, height=2006], bordered=false, maximized=false, minimized=false]
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#31][2026-12-11T14:37:13.257922Z][Render thread] restore.prepare_bounds.request bounds=Bounds[x=308, y=238, width=854, height=480]
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#32][2026-12-11T14:37:13.261079Z][Render thread] restore.prepare_bounds.sync.native.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#33][2026-12-11T14:37:13.262003Z][Render thread] restore.prepare_bounds.sync.game.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#34][2026-12-11T14:37:13.262116Z][Render thread] restore.prepare_bounds.sync.done
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#35][2026-12-11T14:37:13.262194Z][Render thread] restore.prepare_bounds.native=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=false, maximized=false, minimized=false]
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#36][2026-12-11T14:37:13.262291Z][Render thread] restore.border.request bordered=true
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#37][2026-12-11T14:37:13.266658Z][Render thread] restore.border.sync.native.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#38][2026-12-11T14:37:13.266770Z][Render thread] restore.border.sync.game.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#39][2026-12-11T14:37:13.266847Z][Render thread] restore.border.sync.done
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#40][2026-12-11T14:37:13.266908Z][Render thread] restore.after_border.native=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=true, maximized=false, minimized=false]
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#41][2026-12-11T14:37:13.266962Z][Render thread] restore.final_bounds.request bounds=Bounds[x=308, y=238, width=854, height=480]
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#42][2026-12-11T14:37:13.296642Z][Render thread] restore.apply_saved.sync.native.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#43][2026-12-11T14:37:13.299578Z][Render thread] restore.apply_saved.sync.game.begin
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#44][2026-12-11T14:37:13.299714Z][Render thread] restore.apply_saved.sync.done
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#45][2026-12-11T14:37:13.299802Z][Render thread] restore.actual.native=WindowState[bounds=Bounds[x=308, y=238, width=854, height=480], bordered=true, maximized=false, minimized=false]
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#46][2026-12-11T14:37:13.299846Z][Render thread] restore.ok mapping=inactive
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#47][2026-12-11T14:37:13.315429Z][Render thread] game.cached Window.getWidth/Height=3360x4012 Window.getScreenWidth/Height=1680x2006 gui=336x402 scale=10 scope=null gui.screen=net.minecraft.client.gui.screens.PauseScreen mainTarget=2940x1912 compositeTarget=3360x4012
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#48][2026-12-11T14:37:13.315687Z][Render thread] tick.menu screenOpen=true globalMenu=true suspended=true transitioning=false
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#49][2026-12-11T14:37:13.361327Z][Render thread] game.cached Window.getWidth/Height=1708x960 Window.getScreenWidth/Height=854x480 gui=427x240 scale=4 scope=null gui.screen=net.minecraft.client.gui.screens.PauseScreen mainTarget=3360x4012 compositeTarget=3360x4012
+[22:37:13] [Server thread/INFO]: Saving and pausing game...
+[22:37:13] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#50][2026-12-11T14:37:13.395162Z][Render thread] game.cached Window.getWidth/Height=1708x960 Window.getScreenWidth/Height=854x480 gui=427x240 scale=4 scope=null gui.screen=net.minecraft.client.gui.screens.PauseScreen mainTarget=1708x960 compositeTarget=3360x4012
+[22:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:overworld
+[22:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_nether
+[22:37:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_end
+[22:37:19] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#51][2026-12-11T14:37:19.942004Z][Render thread] screen.opening=net.minecraft.client.gui.screens.GenericMessageScreen suspended=true transitioning=false
+[22:37:19] [Server thread/INFO]: Stopping server
+[22:37:19] [Server thread/INFO]: Saving players
+[22:37:19] [Server thread/INFO]: Garfield lost connection: 连接中断
+[22:37:19] [Server thread/INFO]: System chat: Garfield退出了游戏
+[22:37:19] [Server thread/INFO]: Stopping singleplayer server as player logged out
+[22:37:19] [Server thread/INFO]: Saving worlds
+[22:37:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:overworld
+[22:37:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_nether
+[22:37:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[test]'/minecraft:the_end
+[22:37:20] [Server thread/INFO]: Unloading server configs...
+[22:37:20] [Server thread/INFO]: Finished unloading server configs
+[22:37:20] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#52][2026-12-11T14:37:20.146098Z][Render thread] screen.opening=net.minecraft.client.gui.screens.GenericMessageScreen suspended=true transitioning=false
+[22:37:20] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#53][2026-12-11T14:37:20.175300Z][Render thread] screen.opening=net.minecraft.client.gui.screens.TitleScreen suspended=true transitioning=false
+[22:37:20] [Render thread/INFO]: Guest gamepad released: Xbox Series X Controller
+[22:37:20] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#54][2026-12-11T14:37:20.177120Z][Render thread] game.cached Window.getWidth/Height=1708x960 Window.getScreenWidth/Height=854x480 gui=427x240 scale=4 scope=null gui.screen=net.minecraft.client.gui.screens.TitleScreen mainTarget=1708x960 compositeTarget=<null>
+[22:37:20] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#55][2026-12-11T14:37:20.177175Z][Render thread] tick.menu screenOpen=true globalMenu=false suspended=true transitioning=false
+[22:37:20] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#56][2026-12-11T14:37:20.177298Z][Render thread] stop.request enabled=true suspended=true
+[22:37:20] [Render thread/INFO]: [LocalSplitDisplay][LOCAL-HANDS-20261211-R10][#57][2026-12-11T14:37:20.177411Z][Render thread] failure key=localsplit.monitors.players_changed detail=0
+[22:37:20] [Render thread/ERROR]: Cannot apply or restore automatic multi-display mode
+io.github.avelin.localsplit.client.render.AutoMonitorMode$Failure: 0
+	at TRANSFORMER/local_multiplayer@1.2.0-R10/io.github.avelin.localsplit.client.render.AutoMonitorMode$Controller.failure(AutoMonitorMode.java:637)
+	at TRANSFORMER/local_multiplayer@1.2.0-R10/io.github.avelin.localsplit.client.render.AutoMonitorMode$Controller.tick(AutoMonitorMode.java:226)
+	at TRANSFORMER/local_multiplayer@1.2.0-R10/io.github.avelin.localsplit.client.render.AutoMonitorMode.tick(AutoMonitorMode.java:52)
+	at TRANSFORMER/local_multiplayer@1.2.0-R10/io.github.avelin.localsplit.client.render.SplitScreenControls.autoMonitorTick(SplitScreenControls.java)
+	at TRANSFORMER/local_multiplayer@1.2.0-R10/io.github.avelin.localsplit.client.render.SplitScreenControls.onTick(SplitScreenControls.java)
+	at net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27)
+	at net.neoforged.bus.EventBus.post(EventBus.java:360)
+	at net.neoforged.bus.EventBus.post(EventBus.java:328)
+	at TRANSFORMER/neoforge@26.3.0.102/net.neoforged.neoforge.client.ClientHooks.fireClientTickPost(ClientHooks.java:884)
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.tick(Minecraft.java:1948)
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.runTick(Minecraft.java:1215)
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.Minecraft.run(Minecraft.java:938)
+	at TRANSFORMER/minecraft@26.3/net.minecraft.client.main.Main.main(Main.java:294)
+	at net.neoforged.fml.startup.Client.main(Client.java:19)
+[22:37:20] [Render thread/INFO]: Guest gamepad released: Xbox Series X Controller
+[22:37:20] [Render thread/INFO]: Probe secondary connection disconnected: local-multiplayer probe complete
+[22:37:21] [Render thread/INFO]: Stopping!
+[22:37:21] [Render thread/INFO]: Closing FML Loader 40634c96
+[22:37:21] [Render thread/INFO]: Clearing ModLoader
